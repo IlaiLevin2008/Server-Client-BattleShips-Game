@@ -1,0 +1,9 @@
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\bin\Debug\Database1.mdf
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\bin\Debug\Database1_log.ldf
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\bin\Debug\BattleShipServer2.exe.config
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\bin\Debug\BattleShipServer2.exe
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\bin\Debug\BattleShipServer2.pdb
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\obj\Debug\BattleShipServer2.csproj.AssemblyReference.cache
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\obj\Debug\BattleShipServer2.csproj.CoreCompileInputs.cache
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\obj\Debug\BattleShipServer2.exe
+C:\Users\Niv Levin\source\repos\BattleShipServer2\BattleShipServer2\obj\Debug\BattleShipServer2.pdb

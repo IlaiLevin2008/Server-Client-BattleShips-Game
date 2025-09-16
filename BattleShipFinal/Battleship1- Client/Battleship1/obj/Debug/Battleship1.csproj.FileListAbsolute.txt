@@ -1,0 +1,22 @@
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\bin\Debug\Battleship1.exe.config
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\bin\Debug\Battleship1.exe
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\bin\Debug\Battleship1.pdb
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.csproj.AssemblyReference.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.Properties.Resources.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.csproj.GenerateResource.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.csproj.CoreCompileInputs.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.exe
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.pdb
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.Form1.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\Battleship1\Battleship1\obj\Debug\Battleship1.Form2.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\bin\Debug\Battleship1.exe.config
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\bin\Debug\Battleship1.exe
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\bin\Debug\Battleship1.pdb
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.csproj.AssemblyReference.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.Form1.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.Form2.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.Properties.Resources.resources
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.csproj.GenerateResource.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.csproj.CoreCompileInputs.cache
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.exe
+C:\Users\Niv Levin\OneDrive\Desktop\סייבר\BattleShipFinal\Battleship1- Client\Battleship1\obj\Debug\Battleship1.pdb

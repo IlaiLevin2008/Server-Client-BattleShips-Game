@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleShipServer2", "BattleShipServer2\BattleShipServer2.csproj", "{A7EC9F22-DFA5-4DEB-B0B8-09C887DCEEE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7EC9F22-DFA5-4DEB-B0B8-09C887DCEEE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7EC9F22-DFA5-4DEB-B0B8-09C887DCEEE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7EC9F22-DFA5-4DEB-B0B8-09C887DCEEE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7EC9F22-DFA5-4DEB-B0B8-09C887DCEEE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B12CF4F4-A28E-4664-B0F5-32D105708F14}
+	EndGlobalSection
+EndGlobal
